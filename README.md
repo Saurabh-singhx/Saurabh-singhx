@@ -22,18 +22,18 @@
 ## About Me
 
 ```yaml
-role: Full-Stack & GenAI Engineer
+role: Vibe Coder Ultra Pro Max
 location: Plato, Latitude 51.6° N, longitude 9.4° W
 education: IITICTS
-focus: Backend systems, agentic AI pipelines, production-grade RAG
-looking_for: Backend / Full-Stack / GenAI roles 
-relocation: Open to anywhere
+focus: system
+looking_for: Vibe
+relocation: Open to anywhere and for anyone
 currently:
-  - Shipping and hardening Sonix — an AI-powered music streaming platform
-  - Deepening RAG re-ranking & multi-agent orchestration with LangGraph
+  - Shipping and hardening 
+  - Deepening my 
 ```
 
-I'm a self-taught engineer who learns by shipping — every skill on this profile (Docker, AWS, LangGraph, pgvector, BullMQ) was picked up building a real, deployed project, not a tutorial. I care about systems that survive contact with real load, not just code that runs on `localhost`.
+I'm a self-taught engineer who learns by asking AI do everything for me.
 
 <br/>
 
